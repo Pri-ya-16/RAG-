@@ -1,0 +1,8 @@
+pypdf
+groq
+pinecone
+dotenv
+sentence-transformers
+fastapi
+uvicorn
+tkinter  # Usually comes with Python
